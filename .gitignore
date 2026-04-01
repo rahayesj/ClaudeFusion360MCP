@@ -2,6 +2,7 @@ __pycache__/
 *.pyc
 *.pyo
 .bg-shell/
+.bg-shell
 .gsd/
 .planning/
 qa/
@@ -10,3 +11,9 @@ test-data/
 *.stl
 .vscode/
 .mcp.json
+.claude/
+.env
+.env.*
+*.key
+*.pem
+.credentials.json
